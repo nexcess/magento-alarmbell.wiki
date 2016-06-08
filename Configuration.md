@@ -11,3 +11,7 @@
 **Send emails from**: Alarmbell will use this email address to send all notification emails.
 
 **Subject Prefix**:  Alarmbell will prefix all notification email subject lines with this text. This is useful for purposes of spam control and filtering.
+
+***
+
+**Note**: For many providers, it's possible to send a text/SMS by sending the email to the appropriate address, [see here](http://www.livejournal.com/tools/textmessage.bml?mode=details)
